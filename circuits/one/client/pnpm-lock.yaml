@@ -13,10 +13,10 @@ importers:
         version: file:../../../lib(typescript@5.9.3)
       '@solana/kit':
         specifier: ^5.1.0
-        version: 5.1.0(typescript@5.9.3)(ws@8.19.0)
+        version: 5.1.0(typescript@5.9.3)(ws@8.23.1)
       ws:
-        specifier: ^8.18.0
-        version: 8.19.0
+        specifier: ^8.23.1
+        version: 8.23.1
     devDependencies:
       '@types/node':
         specifier: ^22.10.2
@@ -26,6 +26,28 @@ importers:
         version: 4.21.0
       typescript:
         specifier: ^5.6.0
+        version: 5.9.3
+
+  lib:
+    dependencies:
+      '@solana-program/compute-budget':
+        specifier: ^0.11.0
+        version: 0.11.0(@solana/kit@5.1.0(typescript@5.9.3)(ws@8.23.1))
+      '@solana/kit':
+        specifier: ^5.1.0
+        version: 5.1.0(typescript@5.9.3)(ws@8.23.1)
+      ws:
+        specifier: ^8.21.3
+        version: 8.23.1
+    devDependencies:
+      '@types/node':
+        specifier: ^22.10.2
+        version: 22.19.3
+      prettier:
+        specifier: ^3.4.2
+        version: 3.10.2
+      typescript:
+        specifier: ^5.7.2
         version: 5.9.3
 
 packages:
@@ -455,6 +477,11 @@ packages:
   get-tsconfig@4.13.0:
     resolution: {integrity: sha512-1VKTZJCwBrvbd+Wn3AOgQP/2Av+TfTCOlE4AcRJE72W1ksZXbAx8PPBR9RzgTeSPzlPMHrbANMH3LbltH73wxQ==}
 
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+    engines: {node: '>=14'}
+    hasBin: true
+
   resolve-pkg-maps@1.0.0:
     resolution: {integrity: sha512-seS2Tj26TBVOC2NIc2rOe2y2ZO7efxITtLZcGSOnHHNOQ7CkiUBfw0Iw2ck6xkIhPwLhKNLS8BO+hEpngQlqzw==}
 
@@ -474,8 +501,8 @@ packages:
   undici-types@7.18.2:
     resolution: {integrity: sha512-AsuCzffGHJybSaRrmr5eHr81mwJU3kjw6M+uprWvCXiNeN9SOGwQ3Jn8jb8m3Z6izVgknn1R0FTCEAP2QrLY/w==}
 
-  ws@8.19.0:
-    resolution: {integrity: sha512-blAT2mjOEIi0ZzruJfIhb3nps74PRWTCz1IjglWEEpQl5XS/UNama6u2/rjFkDDouqr4L67ry+1aGIALViWjDg==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -568,18 +595,18 @@ snapshots:
 
   '@solana-noir-examples/lib@file:../../../lib(typescript@5.9.3)':
     dependencies:
-      '@solana-program/compute-budget': 0.11.0(@solana/kit@5.1.0(typescript@5.9.3)(ws@8.19.0))
-      '@solana/kit': 5.1.0(typescript@5.9.3)(ws@8.19.0)
-      ws: 8.19.0
+      '@solana-program/compute-budget': 0.11.0(@solana/kit@5.1.0(typescript@5.9.3)(ws@8.23.1))
+      '@solana/kit': 5.1.0(typescript@5.9.3)(ws@8.23.1)
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - fastestsmallesttextencoderdecoder
       - typescript
       - utf-8-validate
 
-  '@solana-program/compute-budget@0.11.0(@solana/kit@5.1.0(typescript@5.9.3)(ws@8.19.0))':
+  '@solana-program/compute-budget@0.11.0(@solana/kit@5.1.0(typescript@5.9.3)(ws@8.23.1))':
     dependencies:
-      '@solana/kit': 5.1.0(typescript@5.9.3)(ws@8.19.0)
+      '@solana/kit': 5.1.0(typescript@5.9.3)(ws@8.23.1)
 
   '@solana/accounts@5.1.0(typescript@5.9.3)':
     dependencies:
@@ -688,7 +715,7 @@ snapshots:
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
 
-  '@solana/kit@5.1.0(typescript@5.9.3)(ws@8.19.0)':
+  '@solana/kit@5.1.0(typescript@5.9.3)(ws@8.23.1)':
     dependencies:
       '@solana/accounts': 5.1.0(typescript@5.9.3)
       '@solana/addresses': 5.1.0(typescript@5.9.3)
@@ -703,11 +730,11 @@ snapshots:
       '@solana/rpc': 5.1.0(typescript@5.9.3)
       '@solana/rpc-parsed-types': 5.1.0(typescript@5.9.3)
       '@solana/rpc-spec-types': 5.1.0(typescript@5.9.3)
-      '@solana/rpc-subscriptions': 5.1.0(typescript@5.9.3)(ws@8.19.0)
+      '@solana/rpc-subscriptions': 5.1.0(typescript@5.9.3)(ws@8.23.1)
       '@solana/rpc-types': 5.1.0(typescript@5.9.3)
       '@solana/signers': 5.1.0(typescript@5.9.3)
       '@solana/sysvars': 5.1.0(typescript@5.9.3)
-      '@solana/transaction-confirmation': 5.1.0(typescript@5.9.3)(ws@8.19.0)
+      '@solana/transaction-confirmation': 5.1.0(typescript@5.9.3)(ws@8.23.1)
       '@solana/transaction-messages': 5.1.0(typescript@5.9.3)
       '@solana/transactions': 5.1.0(typescript@5.9.3)
       typescript: 5.9.3
@@ -800,7 +827,7 @@ snapshots:
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
 
-  '@solana/rpc-subscriptions-channel-websocket@5.1.0(typescript@5.9.3)(ws@8.19.0)':
+  '@solana/rpc-subscriptions-channel-websocket@5.1.0(typescript@5.9.3)(ws@8.23.1)':
     dependencies:
       '@solana/errors': 5.1.0(typescript@5.9.3)
       '@solana/functional': 5.1.0(typescript@5.9.3)
@@ -808,7 +835,7 @@ snapshots:
       '@solana/subscribable': 5.1.0(typescript@5.9.3)
       typescript: 5.9.3
     optionalDependencies:
-      ws: 8.19.0
+      ws: 8.23.1
 
   '@solana/rpc-subscriptions-spec@5.1.0(typescript@5.9.3)':
     dependencies:
@@ -818,7 +845,7 @@ snapshots:
       '@solana/subscribable': 5.1.0(typescript@5.9.3)
       typescript: 5.9.3
 
-  '@solana/rpc-subscriptions@5.1.0(typescript@5.9.3)(ws@8.19.0)':
+  '@solana/rpc-subscriptions@5.1.0(typescript@5.9.3)(ws@8.23.1)':
     dependencies:
       '@solana/errors': 5.1.0(typescript@5.9.3)
       '@solana/fast-stable-stringify': 5.1.0(typescript@5.9.3)
@@ -826,7 +853,7 @@ snapshots:
       '@solana/promises': 5.1.0(typescript@5.9.3)
       '@solana/rpc-spec-types': 5.1.0(typescript@5.9.3)
       '@solana/rpc-subscriptions-api': 5.1.0(typescript@5.9.3)
-      '@solana/rpc-subscriptions-channel-websocket': 5.1.0(typescript@5.9.3)(ws@8.19.0)
+      '@solana/rpc-subscriptions-channel-websocket': 5.1.0(typescript@5.9.3)(ws@8.23.1)
       '@solana/rpc-subscriptions-spec': 5.1.0(typescript@5.9.3)
       '@solana/rpc-transformers': 5.1.0(typescript@5.9.3)
       '@solana/rpc-types': 5.1.0(typescript@5.9.3)
@@ -912,7 +939,7 @@ snapshots:
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
 
-  '@solana/transaction-confirmation@5.1.0(typescript@5.9.3)(ws@8.19.0)':
+  '@solana/transaction-confirmation@5.1.0(typescript@5.9.3)(ws@8.23.1)':
     dependencies:
       '@solana/addresses': 5.1.0(typescript@5.9.3)
       '@solana/codecs-strings': 5.1.0(typescript@5.9.3)
@@ -920,7 +947,7 @@ snapshots:
       '@solana/keys': 5.1.0(typescript@5.9.3)
       '@solana/promises': 5.1.0(typescript@5.9.3)
       '@solana/rpc': 5.1.0(typescript@5.9.3)
-      '@solana/rpc-subscriptions': 5.1.0(typescript@5.9.3)(ws@8.19.0)
+      '@solana/rpc-subscriptions': 5.1.0(typescript@5.9.3)(ws@8.23.1)
       '@solana/rpc-types': 5.1.0(typescript@5.9.3)
       '@solana/transaction-messages': 5.1.0(typescript@5.9.3)
       '@solana/transactions': 5.1.0(typescript@5.9.3)
@@ -1006,6 +1033,8 @@ snapshots:
     dependencies:
       resolve-pkg-maps: 1.0.0
 
+  prettier@3.10.2: {}
+
   resolve-pkg-maps@1.0.0: {}
 
   tsx@4.21.0:
@@ -1021,4 +1050,4 @@ snapshots:
 
   undici-types@7.18.2: {}
 
-  ws@8.19.0: {}
+  ws@8.23.1: {}

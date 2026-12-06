@@ -8,7 +8,7 @@
   "dependencies": {
     "@solana/kit": "^5.1.0",
     "@solana-noir-examples/lib": "file:../../../lib",
-    "ws": "^8.18.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
