@@ -12,7 +12,7 @@
     "@solana-program/system": "^0.10.0",
     "@solana-noir-examples/lib": "file:../../../lib",
     "circomlibjs": "^0.1.7",
-    "ws": "^8.18.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@types/circomlibjs": "^0.1.6",
